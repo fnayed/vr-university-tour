@@ -45,3 +45,6 @@ sysinfo.txt
 # OS
 .DS_Store
 Thumbs.db
+
+# Android build cache
+/.utmp/
