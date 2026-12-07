@@ -13,7 +13,7 @@
 3. Аудиторія: стенд з предметами, підставка для кубка (сокет), глобус, колонка, лампа, плакат, вимикач світла.
 4. Через двері праворуч — лаборантська: скляний стіл, шафа, радіо.
 5. У кожному приміщенні — кнопка «i» з описом.
-6. «Вихід» у меню — застосунок закривається.
+6. Кнопка ☰ на лівому контролері (або «Меню» на стіні) — повертає меню; «Вихід» — застосунок закривається.
 
 ## Керування (контролери Quest)
 | Дія | Кнопка |
@@ -25,6 +25,7 @@
 | Взяти / кинути предмет | Grip (бічна кнопка), рукою біля предмета |
 | Активувати об'єкт променем | навести промінь → Grip |
 | Натиснути кнопку UI | навести промінь → Trigger |
+| Повернути головне меню (і вийти) | кнопка ☰ на лівому контролері або кнопка «Меню» на стіні біля дверей |
 
 Панель «Налаштування комфорту» (біля вікон): кут повороту 30° / 45° / 90°, плавний поворот, віньєтка, швидкість руху.
 
@@ -48,7 +49,7 @@
 Assets/
   Scenes/      VRTour.unity
   Scripts/     Interaction/, Locomotion/, UI/
-  Prefabs/     Chair, Desk, InfoPoint, TeleportZone
+  Prefabs/     Chair, Desk, CeilingLamp, InfoPoint, TeleportZone
   Materials/   Textures/   Models/   Audio/   UI/   Shaders/
 ```
 
@@ -60,8 +61,8 @@ Assets/
 - Input System **1.20.1**, XR Core Utilities **2.6.0**, uGUI / TextMeshPro **2.0.0**
 
 ## Збірка
-Android, IL2CPP, ARM64, Minimum API Level 29, OpenGLES3, Linear, ASTC, Development Build вимкнено.  
-File → Build Profiles → Android / Meta Quest → Build → `Builds/VRTour_Syrbu_v1.apk`.
+Android, IL2CPP, ARM64, Minimum API Level 29, OpenGLES3, Linear, ASTC, **Development Build вимкнено**, Bundle Version Code 2.  
+File → Build Profiles → Android / Meta Quest → Build → `Builds/VRTour_Syrbu_v2.apk`.
 
 ## Джерела ресурсів
 - 3D-моделі меблів — [Kenney Furniture Kit](https://kenney.nl/assets/furniture-kit), ліцензія CC0.
